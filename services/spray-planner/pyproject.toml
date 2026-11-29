@@ -7,6 +7,9 @@ dependencies = [
     "fastapi",
     "uvicorn[standard]",
     "pydantic-settings",
+    "httpx>=0.28.1",
+    "langchain>=1.5.2",
+    "langgraph>=1.2.24",
 ]
 
 [dependency-groups]

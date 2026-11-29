@@ -24,6 +24,7 @@ select = [
 "langchain_core".msg = "LangChain vive apenas em adapters/."
 "langchain_openai".msg = "LangChain vive apenas em adapters/."
 "langgraph".msg = "LangGraph vive apenas em adapters/."
+"langsmith".msg = "LangSmith vive apenas em adapters/."
 "fastapi".msg = "FastAPI vive apenas em adapters/."
 "httpx".msg = "Chamadas HTTP vivem apenas em adapters/."
 "requests".msg = "Chamadas HTTP vivem apenas em adapters/."
