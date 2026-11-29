@@ -1,0 +1,168 @@
+﻿page,crop,section,pest_common_name,pest_scientific_name,trade_name,active_ingredient,dosage,spray_volume_per_ha,toxicological_class,environmental_class,application_interval_days,pre_harvest_interval_days,mode_of_action,manufacturer
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Altacor,clorantraniprole,14 g/100L água,1000,III,II,,14,C e L,Du Pont do Brasil S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Altacor BR,clorantraniprole,14 g/100L água,1000,III,II,,14,C e L,Du Pont do Brasil S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Antrimo,teflubenzurom,30 a 40 ml/100 L água,500 a 1000,IV,II,,15,C e L,Basf S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Avatar,indoxacarbe,500 a 750 ml/100 L água,1000,III,III,7,7,C e L,Du Ponto do Brasil S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Biographolita,álcool laurilico,Armadilha,2/1ha,IV,IV,,,,Bio Controle - Métodos de Controle de Pragas Ltda
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Biolita,(Z)-8-dodecanol,20 saches/ha,"Pendurar na planta a 1,8 m do solo",*,-,,,,Bio Controle - Métodos de Controle de Pragas Ltda
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Decis 25 EC,deltametrina,40 ml/100 L água,1 a 3 L/planta,I,I,15,5,C e L,Bayer S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Delegate,espinetoram,20 a 30 g/100L água,1000,III,II,,3,C e L,Dow Agrosciences Industrial Ltda
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Eleitto,etofenproxi,50 a 70 ml/100L água,1000,III,I,14,3,"C, L e S",Iharabras S.A. Indústria Química
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Imidan 500 WP,fosmete,150 a 200 g/100 L água,800,I,III,7,7,C e L,Cross Link Consultoria
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Iscalure Grafolita,acetato de (E)-8-dodecenila...,Armadilha,1/5ha,*,-,,,,Isca Tecnologias Ltda
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Kalontra,teflubenzurom,30 a 40 ml/100L água,500 a 1000,IV,II,,15,C e L,Basf S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Malathion 1000 EC Cheminova,malationa,150 ml/ 100 L água,600-800,III,II,15,7,C e L,FMC Química do Brasil Ltda
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Match EC,lufenuron,100 ml/100L água,500 a 1000,IV,II,,10,C e L,Syngenta Proteção de Cultivos
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Nomolt 150,teflubenzurom,30 a 40 ml/100L água,500 a 1000,IV,II,,15,C e L,Basf S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Rimon 100 EC,novaluron,40 ml/100L água,800,I,II,14,3,C e L,Adama Brasil S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Rimon Supra,novaluron,40 ml/100L água,800,III,II,14,7,C e L,Adama Brasil S.A.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Splat Grafo,Acetato (E)-8-dodecenila,1 Kg/ha,300,*,IV,90,,,Isca Tecnologias Ltda.
+1,Pessegueiro,INSETICIDAS E ACARICIDAS,Mariposa-oriental,Grapholita molesta,Trebon 100 SC,etofenproxi,"0,15 ml/100 L água",800 a 1000,III,II,15,7,C e L,Sipcam Nichino Brasil S.A.
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-rajado,Tetranychus urticae,Abadin 72 EC,abamectina,15 a 20 ml/100L água,800,I,II,,21,C e L,Cropchem Ltda
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-rajado,Tetranychus urticae,Vertimec 18 EC,abamectina,60 a 80 ml/100L água,800,III,II,,21,C e L,Syngenta Proteção de Cultivos
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-vermelho,Panonychus ulmi,Argenfrut RV,óleo mineral,"09 a 1,8 L/100 L água",1200 a 1500,III,III,Inverno,,C,Agrovant Comércio de Produtos
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-vermelho,Panonychus ulmi,Assist,óleo mineral,2 L/100L água,1000 a 1500,IV,IV,Inverno,,C,Basf S.A.
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-vermelho,Panonychus ulmi,Dytrol,óleo mineral,2 L/100L água,1200 a 1500,IV,III,,20,C,Améribras Indústria e Comercio
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-prateado,Aculus cumulus,Cover DF,enxofre,300 a 600 g/100L água,1000,IV,IV,,SR,C,Basf S.A.
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-prateado,Aculus cumulus,Defend WEG,enxofre,300 a 600 g/100L água,1000,IV,IV,,SR,C,Quimetal Produtos Químicos
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-prateado,Aculus cumulus,Kumulus DF,enxofre,300 a 600 g/100L água,1000,III,III,,SR,C,Basf
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-prateado,Aculus cumulus,Kumulus DF-AG,enxofre,300 a 600 g/100L água,1000,IV,IV,,SR,C,Basf
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Ácaro-prateado,Aculus cumulus,Iharol,óleo mineral,1 a 2 L/100Lágua,1200 a 1500,III,III,Inverno,,C,Iharabras S.A. Indústria Química
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Pulgão-verde,Myzus persicae,Actara 10 GR,tiametoxam,35 a 40 Kg/ha,Ao redor da planta,III,III,,45,S,Syngenta Proteção de Cultivos
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Pulgão-pardo,Anuraphis schwartzi,Malathion 1000 EC Cheminova,malationa,100 ml/100L água,600 a 800,I,III,15,7,C e L,FMC Química do Brasil Ltda
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Pulgão-do-pessegueiro,Anuraphis helichrysi,Malathion 440 EW,malationa,300 mL/100L água,1500,III,II,7,7,C e L,FMC Química do Brasil Ltda
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Cochonilha,diversas,Argenfrut RV,óleo mineral,"09 a 1,8 L/100 L água",1200 a 1500,III,III,Inverno,,C,Agrovant Comércio de Produtos
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Pulgão-lanígero,Eriosoma lanigerum,Argenfrut RV,óleo mineral,"09 a 1,8 L/100 L água",1200 a 1500,III,III,Inverno,,C,Agrovant Comércio de Produtos
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Cochonilha,Pseudaula caspis pentagona,Assist,óleo mineral,2 L/100L água,1000 a 1500,IV,IV,Inverno,,C,Basf S.A.
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Cochonilha,Diversas,Triona,óleo mineral,"1 a 1,5 L/100L de água",1000 a 1500,IV,III,Inverno,,C,Basf S.A.
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-do-mediterrâneo,Ceratitis capitata,Bio Trimedilure,trimedlure,Armadilha,1/3ha,IV,IV,,,,Bio Controle - Métodos de Controle de Pragas Ltda
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-do-mediterrâneo,Ceratitis capitata,Bioceratitis,trimedlure,Armadilha,1/3ha,IV,-,,,,Bio Controle - Métodos de Controle de Pragas Ltda
+2,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-do-mediterrâneo,Ceratitis capitata,Decis 25 EC,deltametrina,40 mL/100L água,1 a 3 L/planta,I,I,15,5,C e L,Bayer S.A.
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-do-mediterrâneo,Ceratitis capitata,Malathion Prentiss,malationa,400 ml/100L água,350 a 500,III,III,7,7,C e L,Prentiss Química Ltda
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-do-mediterrâneo,Ceratitis capitata,Malathion 1000 EC Cheminova,malationa,200 a 100 ml/100L água,600 a 800,I,II,7,7,C e L,FMC Química do Brasil Ltda
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-do-mediterrâneo,Ceratitis capitata,Malathion 440 EW,malationa,300 mL/100L água,1500,III,II,7,7,C e L,FMC Química do Brasil Ltda
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-das-frutas sul-americana,Anastrepha fraterculus,Decis 25 EC,deltametrina,40 mL/100L água,1 a 3 L/planta,I,I,15,5,C e L,Bayer S.A.
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-das-frutas sul-americana,Anastrepha fraterculus,Delegate,espinetoram,20 a 30 g/100L água,1000,III,II,,3,C e L,Dow Agrosciences Industrial Ltda
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-das-frutas sul-americana,Anastrepha fraterculus,Eleitto,etofenproxi,50 a 70 ml/100L água,1000,III,I,14,3,"C, L e S",Iharabras S.A. Indústria Química.
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-das-frutas sul-americana,Anastrepha fraterculus,Malathion Prentiss,malationa,400 ml/100L água,350 a 500,III,III,7,7,C e L,Prentiss Química Ltda
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Mosca-das-frutas sul-americana,Anastrepha fraterculus,Malathion 1000 EC Cheminova,malationa,200 a 100 ml/100L água,600 a 800,I,II,7,7,C e L,FMC Química do Brasil Ltda
+3,Pessegueiro,INSETICIDAS E ACARICIDAS,Lagarta-das-fruteira,Argyrotae nia sphalerop a,Delegate,espinetoram,20 a 30 g/100L água,1000,III,II,,3,C e L,Dow Agrosciences Industrial Ltda
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Agata,fluazinam,100 mL/100L água,1000,II,I,7,7,C,ISK Biosciences do Brasil
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Altima,fluazinam,100 mL/100L água,1000,II,I,7,7,C,ISK Biosciences do Brasil
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,AUG 137,tebuconazol,80 ml/100 L água,800 a 1000,I,II,7,7,S,Avgust Crop Protection
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Botran 750,diclorana,150g/100 L água,1000,II,II,7,1,C,Cross Link Consultoria
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Captam 500 PM,captana,240g/100L água,,I,III,7,1,C,Arysta Lifescience do Brasil
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Cignus,fluazinam,100 ml/100L água,1000,II,I,7,7,C,ISK Biosciences do Brasil
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Cobre Atar BR,óxido cuproso,240g/100L água,500 a 1000,IV,III,7 a 10,SR,C,Albaugh Agro Brasil Ltda.
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Cobre Atar MZ,óxido cuproso,240g/100L água,500 a 1000,IV,III,7 a 10,SR,C,Albaugh Agro Brasil Ltda.
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Constant,tebuconazol,100 Ml/100L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Cover DF,enxofre,300 a 600 g/100L água,1000,IV,IV,,SR,C,Basf S.A.
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Cuprozed,oxicloreto de cobre + mancozebe,200 g/100L água,500 a 1500,IV,II,7,21,C,Sipcam Nichino Brasil Ltda.
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Curygen EC,difenoconazol,30 ml/100L água,1300,I,II,7,10,S,Avgust Crop Protection..
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Defend WEG,enxofre,300 a 600 g/100L água,1000,IV,IV,,SR,C,Quimetal Produtos Químicos
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Delan,ditianona,125g/100L água,1000,I,II,,28,C,Basf
+4,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Dificor,difenoconazol,30 ml/100L água,800 a 1300,I,II,7,10,S,Cross Link Consultoria e..
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Dithane NT,mancozed,200g?100L água,1 a 4 L/planta,I,II,7,21,C,Dow Agrosciences Industrial Ltda
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Dodex 450 SC,dodina,85 a 175 ml/100L água,1000 a 1500,I,III,15,14,S,Oxon Brasil Defensivos...
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Elite,tebuconazol,100 mL/100L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Emzeb 800 WP,mancozebe,200g/100L água,1 a 4L/planta,II,III,15,21,C,Sabero Organics América
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Folicur 200 EC,tebuconazol,100 ml/100L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Fore NT,mancozebe,200g/100 L água,1 a 4 L/planta,I,II,7,21,C,Dow Agrosciences Industrial Ltda
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Fortuna 800 WP,mancozebe,200g/100 L água,400 a 1000,III,III,7,21,C,Agrovant Comércio de Produtos
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Frowncide 500 SC,fluazinan,100 mL/100L água,1000,II,I,7,7,C,ISK Biosciences do Brasil...
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Ipro 500 SC,iprodiona,150 g/100L água,1200,III,III,,3,C,Tradecorp do Brasil Comercio
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Keysol EC,tebuconazol,80 mL/100 L água,800 a 1000,I,II,7,7,S,Avgust Crop Protection...
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Kumulus DF,enxofre,300 a 600 g/100L água,1000,III,III,,SR,C,Basf
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Kumulus DF-AG,enxofre,300 a 600 g/100L água,1000,IV,IV,,,C,Basf
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Legacy,fluazinam,100 mL/100L água,1000,II,I,7,7,C,ISK Biosciences do Brasil
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Magic,iprodiona,150g/100L água,1200,III,III,,3,C,Tradecomp do Brasil
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Manzate 800,mancozebe,200g/100L água,1 a 4 L/planta,I,II,7 a 14,21,C,UPL do Brasil Indústria
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Nativo,Trifloxistrobina + tebucona,"0,6 a 0,75 L/ha",800 a 1000,III,II,7,1,S,Bayer S.A.
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Orbis,tebuconazol,100 ml/100Lágu a,800 a 1000,I,II,15,7,S,BRA Defensivos Agrícolas
+5,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Orthocide 500,captana,240g/100L água,1 a 3 L/planta,I,II,7,1,C,Arysta Lifescience do Brasil
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Prima Plus,difenoconazol,30 mL/100L água,800 a 1300,I,II,7,10,S,Helm do Brasil Mercantil
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Ramexane 850 PM,oxicloreto de cobre,200g/100L água,500 a 1000,IV,III,15,7,C,Sipcam Nichino Brasil S.A.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Redshield 750,óxido cuproso,160g/100L água,500 a 1000,III,III,7 a 10,SR,S,Agrovant Comércio de...
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Rovral,iprodiona,150 g/100L água,1000,I,II,,3,C,FMC Química do Brasil Ltda.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Rovral SC,iprodiona,150 g/100L água,1000 a 1200,II,III,,3,C,FMC Química do Brasil Ltda.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Score,difenoconazol,30 mL/100L água,800 a 1300,I,II,7,10,S,Syngenta Proteção de Cultivos
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Sumiguard 500 WP,procimidona,150 a 200g/100L água,1000,II,II,7,7,S,Sumitomo Chemical do Brasil
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Sumilex 500 WP,procimidona,150 a 200g/100L água,1000,II,II,7,7,S,Sumitomo Chemical do Brasil
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Tebas,tebuconazol,100 ml/100L água,800 a 1000,I,II,15,7,S,BRA Defensivos Agrícolas
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Triade,tebuconazol,100 mL/100 L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Volna 250 EC,difenoconazol,30 mL/100L água,1300,I,II,7,10,S,Avgust Crop Protection..
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-parda,Monilinia fructicola,Wanzeb,mancozebe,200g/100L água,1 a 4 L/planta,III,II,14,21,C,Sipcam Nichino Brasil S.A.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Alto 100,ciproconazol,20 ml/100L água,1000,III,II,10,14,S,Syngenta Proteção de Cultivos
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Amistar Top,Azoxistrobina + diferocon,600 ml/ha,600,II,II,7 a 14,10,S,Syngenta Proteção de Cultivos
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Amistar WG,Azoxistrobina,95 a 160 g/ha,600 a 1000,IV,II,7 a 14,7,S,Syngenta Proteção de Cultivos
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,AUG 137,tebuconazol,80 ml/100 L água,800 a 1000,I,II,15,7,S,Avgust Crop Protection
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Cabrio Top,Metiram + piraclostrobina,250 a 300 g/100L água,1000,III,II,10,7,C + S,Basf S.A.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Constant,tebuconazol,100 Ml/100L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+6,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Cuprozed,oxicloreto de cobre + mancozebe,200 g/100L água,500 a 1500,IV,II,7,21,C,Sipcam Nichino Brasil Ltda.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Dithane NT,mancozed,200g/100L água,1 a 4 L/planta,I,II,15,21,C,Dow Agrosciences Industria
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Elite,tebuconazol,100 mL/100L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Emzeb 800 WP,mancozebe,200g/100L água,1 a 4L/planta,II,III,15,21,C,Sabero Organics América
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Folicur 200 EC,tebuconazol,100 ml/100L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Fore NT,mancozebe,200g/100 L água,1 a 4 L/planta,I,II,15,21,C,Dow Agrosciences Industrial Ltda
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Fortuna 800 WP,mancozebe,200g/100 L água,400 a 1000,III,III,15,21,C,Agrovant Comércio de Produtos
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Keysol EC,tebuconazol,80 mL/100 L água,800 a 1000,I,II,15,7,S,Avgust Crop Protection...
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Manzate 800,mancozebe,200g/100L água,1 a 4 L/planta,I,II,7 a 14,21,C,UPL do Brasil Indústria
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Orbis,tebuconazol,100 ml/100Lágu a,800 a 1000,I,II,15,7,S,BRA Defensivos Agrícolas
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Tebas,tebuconazol,100 ml/100L água,800 a 1000,I,II,15,7,S,BRA Defensivos Agrícolas
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Triade,tebuconazol,100 mL/100 L água,800 a 1000,III,II,15,7,S,Bayer S.A.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Vantigo,azoxistrobina,12 a 20 g/100L água,600 a 1000,IV,III,7 a 14,7,S,Syngenta Proteção de Cultivos
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Ferrugem,Tranzschelia discolor,Wanzeb,mancozebe,200g/100L água,1 a 4 L/planta,III,II,14,21,C,Sipcam Nichino Brasil S.A.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-mole,Rhizopus stolonifer,Botran 750,diclorana,100 a 120 g/100L água,1000,III,II,7,1,C,Cross Link Consultoria ...
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Podridão-mole,Rhizopus stolonifer,Cuprozed,oxicloreto de cobre + mancozebe,200 g/100L água,500 a 1500,IV,II,7,21,C,Sipcam Nichino Brasil Ltda.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Antracnose,Colletotrichum gloeosporioides,Cabrio Top,Metiram + piraclostrobina,250 a 300 g/100L água,1000,III,II,10,7,C + S,Basf S.A.
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Antracnose,Colletotrichum gloeosporioides,Delan,ditianona,125g/100L água,1000,I,II,,28,C,Basf
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Antracnose,Colletotrichum gloeosporioides,Orthocide 500,captana,240g/100L água,1 a 3 L/planta,I,II,7,1,C,Arysta Lifescience do Brasil
+7,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Antracnose,Colletotrichum gloeosporioides,Serenade,Bacillus subtilis,2 a 4 L/ha,300 a 1000,,,7,SR,,
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Sarna,Cladosporium carpophilum,Cobre Atar BR,óxido cuproso,240g /100L água,500 a 1000,IV,III,7 a 10,SR,C,Albaugh Agro Brasil Ltda.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Sarna,Cladosporium carpophilum,Cobre Atar MZ,óxido cuproso,240g/100L água,500 a 1000,IV,III,7 a 10,SR,C,Albaugh Agro Brasil Ltda.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Sarna,Cladosporium carpophilum,Cuprozed,oxicloreto de cobre + mancozebe,200 g/100L água,500 a 1500,IV,II,7,21,C,Sipcam Nichino Brasil Ltda.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Sarna,Cladosporium carpophilum,Orthocide 500,captana,240g/100L água,1 a 3 L/planta,I,II,7,1,C,Arysta Lifescience do Brasil
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Sarna,Cladosporium carpophilum,Redshield 750,óxido cuproso,160g/100L água,500 a 1000,III,III,7 a 10,SR,S,Agrovant Comércio de...
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Crespeira,Taphrina deformans,Cobre Atar BR,óxido cuproso,240g/100L água,500 a 1000,IV,III,7 a 10,SR,C,Albaugh Agro Brasil Ltda.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Crespeira,Taphrina deformans,Cobre Atar MZ,óxido cuproso,240g/100L água,500 a 1000,IV,III,7 a 10,SR,C,Albaugh Agro Brasil Ltda.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Crespeira,Taphrina deformans,Fortuna 800 WP,mancozebe,200g/100 L água,400 a 1000,III,III,15,21,C,Agrovant Comércio de Produtos
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Crespeira,Taphrina deformans,Orthocide 500,captana,240g/100L água,1 a 3 L/planta,I,II,7,1,C,Arysta Lifescience do Brasil
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Crespeira,Taphrina deformans,Redshield 750,óxido cuproso,160g/100L água,500 a 1000,III,III,7 a 10,SR,S,Agrovant Comércio de...
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Crespeira,Taphrina deformans,Wanzeb,mancozebe,200g/100L água,1 a 4 L/planta,III,II,14,21,C,Sipcam Nichino Brasil S.A.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Mofo cinzento,Botrytis cinera,Mythos,pirimetanil,2L/ha,500 a 1000,III,II,7,1,C,Basf S.A.
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Mofo cinzento,Botrytis cinera,Serenade,Bacillus subtilis,2 a 4 L/ha,300 a 1000,III,IV,7,SR,,
+8,Pessegueiro,FUNGICIDAS/BACTERICIDAS,Mofo cinzento,Botrytis cinera,Sonata,Bacillus pumilus,2 a 4 L/ha,1000 a 2000,III,IV,7,SR,C,Bayer S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Astral,glifosato,"0,5 a 0,6 L/ha",300 a 400,I,III,,30,S,Prentiss Química Ltda
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Cleanup,glifosato sal de isopropila,"0,5 a 0,6 L/ha",300 a 400,I,III,,30,S,Rainbow Defensivos Agrícolas
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Credit,glifosato,1 a 6 L/ha,300 a 400,III,III,,30,S,Nufarm Indústria Química e Farmacêutica S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Credit 480,glifosato,1 a 6 L/ha,300 a 400,IV,III,,30,S,Nufarm Indústria Química e Farmacêutica S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Direct,glifosato-sal de amônio,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Monsanto do Brasil Ltda.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Finale,glufosinato-sal de amônio,2L/ha,300 a 600,I,III,,7,S,Bayer S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Fusta WG,glifosato-sal de amônio,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Monsanto do Brasil Ltda.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato Alta 480 SL,glifosato,1 a 6 L/ha,200 a 400,III,III,,30,S,ALTA-America Latina Tecnologia
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato Fersol 480,glifosato,1 a 6 L/ha,200 a 400,III,III,,30,S,Ameribrás Industria e Comercio
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato IPA 480 Rainbow,glifosato,1 a 6 L/ha,200 a 400,I,III,,30,S,Rainbow Defensivos Agrícolas
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato Nortox,glifosato,1 a 6 L/ha,150 a 450,III,III,,30,S,Nortox S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato Nortox SL,glifosato,1 a 6 L/ha,150 a 450,III,III,,30,S,Nortox S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato Nuf BR,glifosato,1 a 6 L/ha,200 a 400,III,III,,30,S,Nufarm Indústria Química e Farmacêutica S.A.
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glifosato 480 SL Alamos,glifosato,1 a 6 L/ha,200 a 400,I,III,,30,S,Alamos do Brasil Ltda
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Gister,glifosato-sal de isopropila,1 a 6 L/ha,200 a 400,II,III,,30,S,Sinos do Brasil Ltda
+9,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Gli-Up,glifosado-sal de amonio,"0,5 a 3,5 L/ha",200,III,III,,30,S,Cropchem Ltda
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glizmax Prime,glifosato,"1 a 4,5 L/ha",100 a 400,III,III,,30,S,Dow Agrosciences Industria
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glyox,glifosato,1 a 6 L/ha,300,IV,III,,30,S,Nortox S.A.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Glyphon,glifosato,1 a 6 L/ha,300 a 400,I,III,,,S,Nortox S.A.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Liberty BCS,glufosinato-sal de amônio,2 L/ha,300 a 600,I,II,,7,S,Bayer S.A.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Nufosate,glifosato,1 a 6 L/ha,200 a 400,III,III,,30,S,Nufarm Indústria Química e Farmacêutica S.A.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Nufosate WG,glifosato,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Nufarm Indústria Química e Farmacêutica S.A.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Patrol SL,glufosinato-sal de amônio,2 L/ha,350,I,III,,7,S,Adama Brasil S.A.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Potensato,glifosato-sal de isopropila,1 a 5 L/ha,100 a 400,III,III,,30,S,Stockton – Agrimor do Brasil
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Preciso,glifosato,"0,5 a 3,5 L/ha",200,III,III,,30,S,Albaugh agro Brasil Ltda.
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Ridover,glifosato,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Rainbow Defensivos Agrícolas
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Roundap original,glifosato-sal de isopropila,1 a 6 L/ha,80 a 400,III,III,,30,S,Monsanto do Brasil Ltda
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Roundap WG,glifosato-sal de amônio,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Monsanto do Brasil Ltda
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Rustler WG,glifosato-sal de amônio,"0,5 a 3 L/ha",50 a 250,III,III,,30,S,Monsanto do Brasil Ltda
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Soldier,glifosato,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Rainbow Defensivos Agrícolas
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Stinger WG,glifosato-sal de amônio,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Monsanto do Brasil Ltda
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Tupan 720 WG,glifosato-sal de amônio,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,Cropchem Ltda
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Weedspray,Glifosato-sal de dimetilam,"05 a 3,5 L/ha",200 a 400,I,III,,30,S,Rainbow Defensivos Agrícolas
+10,Pessegueiro,HERBICIDAS,Ervas daninhas,Diversas espécies,Zafera,glifosato-sal de amônio,"0,5 a 3,5 L/ha",50 a 250,III,III,,30,S,ALTA - America Latina ..
