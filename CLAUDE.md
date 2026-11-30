@@ -168,7 +168,8 @@ uv run pytest tests/unit
 uv run pytest tests/integration
 uv run ruff check . && uv run ruff format --check .
 uv run mypy src
-uv run python evals/run_evals.py
+uv run --env-file ../../.env python -m evals.run_evals [--local]   # LLM real; --local só imprime o placar, sem experimento no LangSmith (spray-planner: ver evals/README.md)
+uv run --env-file ../../.env python -m spray_planner.adapters.inbound.cli.cli "pergunta"   # apenas spray-planner: conversa com o agente (modelo real e rastro no LangSmith)
 uv run alembic upgrade head          # apenas label-advisor
 uv run alembic revision -m "descricao"   # nova migração (revise o SQL; não confie cegamente em --autogenerate)
 ```

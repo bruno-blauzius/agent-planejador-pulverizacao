@@ -1,6 +1,6 @@
 # ADR 0023: Agente do planejador com LangChain 1.x, LangGraph e LangSmith
 
-- **Status:** proposto (2026-11-29)
+- **Status:** proposto (2026-11-29); fase 0 implementada (modelo OpenAI respondendo pela CLI)
 - **Data:** 2026-11-29
 
 ## Contexto
@@ -22,7 +22,9 @@ O `spray-planner` precisa de um agente que responda "quando posso pulverizar?" c
 
 ## Decisão
 
-- Dependências do serviço: `langchain` (1.x) e `langgraph` (1.x); o `langsmith` vem com elas. O pacote do provedor de LLM (`langchain-<provedor>`) entra quando o provedor for escolhido, pelo desenvolvedor do agente, e é registrado neste ADR.
+- Dependências do serviço: `langchain` (1.x), `langgraph` (1.x) e `langchain-openai`; o `langsmith` vem com elas.
+- Provedor **OpenAI**. O modelo é configuração, no formato do `init_chat_model` (`SPRAY_PLANNER_LLM_MODEL`, padrão `openai:gpt-4.1-mini`), e a chave vem de `OPENAI_API_KEY`. Trocar de modelo ou de provedor é mudar a variável (e adicionar o pacote `langchain-<provedor>`), sem tocar no código.
+- O modelo é criado na raiz de composição (`build_chat_model` em `main.py`) e entregue a `build_graph(model)` em `adapters/inbound/agent/graph.py`; a CLI e, depois, a API usam as duas funções.
 - Observabilidade com LangSmith, ligada só por variável de ambiente (`LANGSMITH_TRACING`, `LANGSMITH_API_KEY`, `LANGSMITH_ENDPOINT`). Nenhuma chave no código.
 - **Fronteira:** o agente é um adaptador de entrada em `src/spray_planner/adapters/inbound/agent/` (ferramentas, schemas Pydantic dos argumentos, grafo, prompts em `prompts/`) e a CLI de conversa em `adapters/inbound/cli/`. As ferramentas recebem casos de uso já montados (`FindSprayWindows` e os próximos) pela raiz de composição (`main.py`, funções `build_*`), validam a entrada, chamam `execute` e serializam a saída. Nenhuma regra de aptidão, conta ou chamada HTTP mora no agente.
 - Erros de aplicação chegam ao agente como exceções tipadas (`WeatherUnavailableError`, `PlanningRequestError`); a ferramenta os traduz para uma saída que o prompt manda comunicar com honestidade.
@@ -41,5 +43,5 @@ O `spray-planner` precisa de um agente que responda "quando posso pulverizar?" c
 
 ## Pendências
 
-- Provedor e modelo do LLM (registrar aqui com o pacote `langchain-<provedor>`).
+- **Autenticação do agente na API** (o ADR 0015, D6, deixa "agentes, em ADR futuro"). Até lá, talhões e histórico vêm do catálogo em memória (`adapters/outbound/fields/in_memory.py`, atrás das portas `FieldReader` e `ApplicationHistoryReader`). Opções a decidir: (a) a API, que orquestra o agente (ADR 0016), emite um token curto e somente leitura, preso ao usuário, à empresa e ao escopo de fazendas, e o agente o devolve nas chamadas; (b) *token exchange* do Keycloak; (c) a API envia os talhões no próprio pedido e o agente não chama a API. O `Field` da API também precisa expor um ponto representativo do talhão (hoje só tem o polígono).
 - Checkpointer da conversa: em memória na fase 2; persistente quando a API orquestrar conversas (ADR 0016, decisão em aberto 1).

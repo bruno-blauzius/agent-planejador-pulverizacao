@@ -18,6 +18,10 @@ class Settings(BaseSettings):
     api_base_url: str = "http://api:8080"
     port: int = 8000
 
+    # Modelo do agente no formato do init_chat_model do LangChain ("<provedor>:<modelo>");
+    # a chave do provedor vem da variável dele (ex.: OPENAI_API_KEY), nunca daqui.
+    llm_model: str = "openai:gpt-4.1-mini"
+
     # Previsão do tempo (Open-Meteo).
     weather_base_url: str = "https://api.open-meteo.com"
     weather_timeout_seconds: float = 10.0
@@ -45,3 +49,8 @@ class Settings(BaseSettings):
     # Tamanho do pedido e da resposta da ferramenta.
     max_forecast_days: int = 5
     max_windows: int = 8
+
+    # Vários talhões: limite por pedido e célula de previsão compartilhada (graus; a mesma
+    # granularidade do cache de clima da API, ADR 0022).
+    max_fields_per_request: int = 10
+    forecast_cell_degrees: float = 0.01

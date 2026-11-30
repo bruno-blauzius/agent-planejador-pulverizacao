@@ -180,6 +180,7 @@ services:
       # O agente lê talhões pela API, nunca pelo banco.
       SPRAY_PLANNER_API_BASE_URL: http://agro-api:8080
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      SPRAY_PLANNER_LLM_MODEL: ${SPRAY_PLANNER_LLM_MODEL:-openai:gpt-4.1-mini}
       LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
       LANGSMITH_ENDPOINT: ${LANGSMITH_ENDPOINT:-}
       LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}

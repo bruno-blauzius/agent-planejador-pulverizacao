@@ -1,9 +1,16 @@
 PYTHON_SERVICES := services/spray-planner services/label-advisor
 
-.PHONY: hooks lint security audit up dev down build logs ps keycloak keycloak-check keycloak-test keycloak-seed keycloak-verify keycloak-audit keycloak-types migrate-up migrate-down migrate-version api-load-municipalities db-test api-test-keycloak api-test-oidc
+.PHONY: hooks lint security audit up dev down build logs ps keycloak keycloak-check keycloak-test keycloak-seed keycloak-verify keycloak-audit keycloak-types migrate-up migrate-down migrate-version api-load-municipalities db-test api-test-keycloak api-test-oidc eval
 
 up: ## Sobe Postgres, api, agentes e web (exige a network externa inceres-infra)
 	docker compose up -d --build
+
+eval: ## Avaliações dos agentes com LLM real (custa chamadas; lê o .env; EVAL_ARGS=--local para só o placar no terminal)
+	@for svc in $(PYTHON_SERVICES); do \
+		if [ -f $$svc/evals/run_evals.py ]; then \
+			(cd $$svc && uv run --env-file ../../.env python -m evals.run_evals $(EVAL_ARGS)) || exit 1; \
+		else echo "$$svc: sem evals/run_evals.py, pulando"; fi; \
+	done
 
 keycloak: ## Aplica no Keycloak do infra-docker (realm inceres) o client, as roles e os grupos do produto
 	uv run --no-project python infra/keycloak/apply_product.py --init-secrets

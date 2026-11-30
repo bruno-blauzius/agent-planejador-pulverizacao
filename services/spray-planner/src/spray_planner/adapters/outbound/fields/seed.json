@@ -1,0 +1,22 @@
+{
+  "fields": [
+    {"id": "fld-sr-t1", "farm_id": "farm-santa-rita", "farm_name": "Fazenda Santa Rita", "name": "T1", "block": "Norte", "crop": {"code": "soybean", "name": "Soja"}, "variety": "Soja precoce", "area_ha": "42.5", "latitude": -24.948, "longitude": -53.452},
+    {"id": "fld-sr-t2", "farm_id": "farm-santa-rita", "farm_name": "Fazenda Santa Rita", "name": "T2", "block": "Norte", "crop": {"code": "soybean", "name": "Soja"}, "variety": "Soja média", "area_ha": "38.0", "latitude": -24.951, "longitude": -53.447},
+    {"id": "fld-sr-t3", "farm_id": "farm-santa-rita", "farm_name": "Fazenda Santa Rita", "name": "T3", "block": "Sul", "crop": {"code": "soybean", "name": "Soja"}, "variety": "Soja precoce", "area_ha": "55.0", "latitude": -24.953, "longitude": -53.453},
+    {"id": "fld-sr-t4", "farm_id": "farm-santa-rita", "farm_name": "Fazenda Santa Rita", "name": "T4", "block": "Sul", "crop": {"code": "corn_second_season", "name": "Milho safrinha"}, "variety": null, "area_ha": "30.2", "latitude": -24.946, "longitude": -53.446},
+    {"id": "fld-sr-t5", "farm_id": "farm-santa-rita", "farm_name": "Fazenda Santa Rita", "name": "T5", "block": null, "crop": {"code": "wheat", "name": "Trigo"}, "variety": null, "area_ha": "25.8", "latitude": -24.954, "longitude": -53.449},
+    {"id": "fld-be-c1", "farm_id": "farm-boa-esperanca", "farm_name": "Sítio Boa Esperança", "name": "C1", "block": "Baixada", "crop": {"code": "coffee_arabica", "name": "Café arábica"}, "variety": "Catuaí 144", "area_ha": "18.4", "latitude": -21.301, "longitude": -46.712},
+    {"id": "fld-be-c2", "farm_id": "farm-boa-esperanca", "farm_name": "Sítio Boa Esperança", "name": "C2", "block": "Encosta", "crop": {"code": "coffee_arabica", "name": "Café arábica"}, "variety": "Mundo Novo", "area_ha": "22.7", "latitude": -21.304, "longitude": -46.708},
+    {"id": "fld-be-t7", "farm_id": "farm-boa-esperanca", "farm_name": "Sítio Boa Esperança", "name": "T7", "block": "Encosta", "crop": {"code": "coffee_arabica", "name": "Café arábica"}, "variety": "Catuaí 144", "area_ha": "55.0", "latitude": -21.297, "longitude": -46.713}
+  ],
+  "applications": [
+    {"field_id": "fld-sr-t1", "applied_at": "2026-11-10T08:00:00-03:00", "product_name": "Inseticida IN-4", "product_kind": "insecticide"},
+    {"field_id": "fld-sr-t1", "applied_at": "2026-11-24T08:00:00-03:00", "product_name": "Fungicida FG-12", "product_kind": "fungicide"},
+    {"field_id": "fld-sr-t2", "applied_at": "2026-11-28T07:30:00-03:00", "product_name": "Herbicida HB-7", "product_kind": "herbicide"},
+    {"field_id": "fld-sr-t3", "applied_at": "2026-11-18T09:00:00-03:00", "product_name": "Fungicida FG-12", "product_kind": "fungicide"},
+    {"field_id": "fld-sr-t5", "applied_at": "2026-11-05T08:00:00-03:00", "product_name": "Herbicida HB-7", "product_kind": "herbicide"},
+    {"field_id": "fld-be-c1", "applied_at": "2026-11-20T08:00:00-03:00", "product_name": "Fungicida FG-3", "product_kind": "fungicide"},
+    {"field_id": "fld-be-c2", "applied_at": "2026-11-29T16:00:00-03:00", "product_name": "Foliar FL-2", "product_kind": "foliar"},
+    {"field_id": "fld-be-t7", "applied_at": "2026-11-15T08:00:00-03:00", "product_name": "Inseticida IN-9", "product_kind": "insecticide"}
+  ]
+}
