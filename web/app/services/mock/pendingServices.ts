@@ -2,9 +2,11 @@
  * Dev bridge between the real API and the mock (ADR 0010, 0015).
  *
  * With the real API the session, users, invitations, companies, profile, farms,
- * fields, crops, owners, the relief (ADR 0021) and the trafficability of the
- * fields (ADR 0022) come from services/api, but the dashboard, the planner,
- * applications, "Hoje" and weather are still `planned` in the contract. This
+ * fields, crops, owners, the relief (ADR 0021), the trafficability of the
+ * fields (ADR 0022) and the planner chat (`POST /planner/messages`, ADR 0026)
+ * come from services/api, but the dashboard, the planner window map and hourly
+ * conditions, applications, "Hoje" and weather are still `planned` in the
+ * contract. This
  * module keeps those on the in-memory mock so the rest of the app stays usable
  * (the relief and trafficability mocks, `terrainMock.ts` and
  * `trafficabilityMock.ts`, now serve only `NUXT_PUBLIC_API_MOCK=true`). The mock only knows its own seed users, so each request
@@ -51,5 +53,10 @@ export function createPendingMockServices(real: ApiServices, options: PendingMoc
     },
   })
   const replacements = Object.fromEntries(PENDING_SERVICE_KEYS.map(key => [key, mock[key]]))
-  return { ...real, ...replacements }
+  return {
+    ...real,
+    ...replacements,
+    // The chat talks to the real agent; the window map and conditions are still planned.
+    planner: { ...mock.planner, sendMessage: real.planner.sendMessage },
+  }
 }

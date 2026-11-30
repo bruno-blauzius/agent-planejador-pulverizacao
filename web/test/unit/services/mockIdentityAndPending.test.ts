@@ -72,6 +72,15 @@ describe('createPendingMockServices (real API + mock for the endpoints still pla
     for (const key of PENDING_SERVICE_KEYS) expect(merged[key]).not.toBe(real[key])
   })
 
+  it('sends the planner chat to the real API (ADR 0026) and keeps the window map and conditions on the mock', () => {
+    const real = createSsoRealServices()
+    const merged = createPendingMockServices(real, { latencyMs: 0, getRole: () => 'admin' })
+
+    expect(merged.planner.sendMessage).toBe(real.planner.sendMessage)
+    expect(merged.planner.getWindowMap).not.toBe(real.planner.getWindowMap)
+    expect(merged.planner.getDayConditions).not.toBe(real.planner.getDayConditions)
+  })
+
   it('serves the relief from the real API (ADR 0021): terrain is no longer a pending service', () => {
     const real = createSsoRealServices()
     const merged = createPendingMockServices(real, { latencyMs: 0, getRole: () => 'admin' })
