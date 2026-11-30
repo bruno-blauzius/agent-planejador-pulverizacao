@@ -64,7 +64,10 @@ tags:
   - name: Dashboard
     description: Painel do administrador (ADR 0013). **Ainda não implementado** (planned).
   - name: Planner
-    description: Planejador de pulverização, confirmação humana e visão do operador (ADR 0016). **Ainda não implementado** (planned).
+    description: |
+      Planejador de pulverização, confirmação humana e visão do operador (ADR 0016). `POST /planner/messages` está
+      **implementado** (ADR 0026): a API orquestra o agente do spray-planner pela rede interna. Mapa de janelas,
+      condições e o restante da tag seguem **não implementados** (planned).
 paths:
   /health/live:
     get:
@@ -2264,17 +2267,29 @@ paths:
     post:
       tags: [Planner]
       operationId: sendPlannerMessage
-      x-status: planned
+      x-status: implemented
       x-permission: planner.use
       security:
         - sessionCookie: []
         - bearerAuth: []
       summary: Envia uma mensagem ao agente de pulverização
       description: |
-        Ainda não implementado (ADR 0016). A API orquestra o spray-planner; o front nunca o chama.
+        A API orquestra o spray-planner (ADR 0016 e 0026); o front nunca o chama. Exige `planner.use`.
         Resposta única (sem streaming). Aptidão, durações, alertas e fontes consultadas chegam prontos.
         Nada é registrado por esta rota: o plano é só uma proposta (ver `POST /applications`).
-        Falha do agente responde `502 agent_unavailable`; falha da previsão, `502 weather_unavailable`.
+
+        A API envia ao agente um retrato dos talhões de `context.field_ids` (nome, cultura, área, um ponto
+        dentro do talhão e a trafegabilidade por dia, a mesma de `GET .../trafficability`); talhão sem
+        estado do solo conhecido hoje vai sem veredito, nunca com um inventado. `conversation_id` nulo
+        inicia uma conversa: a API gera o identificador e o devolve. A conversa fica **em memória no
+        spray-planner** e se perde quando ele reinicia (ADR 0026). `consulted` lista só as fontes que o
+        agente de fato consultou. Nesta fase, `plan` é sempre nulo e `suggestions`, vazio.
+
+        Fazenda de outra empresa (ou inexistente) responde `404`; fazenda fora do `farm_scope`,
+        `403 out_of_scope`; talhão que não é da fazenda, texto vazio ou com mais de 2000 caracteres,
+        identificador malformado ou mais de 50 talhões, `422`. Falha do agente (fora do ar, tempo
+        esgotado, resposta inválida ou API sem o segredo do agente configurado) responde
+        `502 agent_unavailable`; falha da previsão, `502 weather_unavailable`.
       requestBody:
         required: true
         content:
@@ -2292,6 +2307,8 @@ paths:
           $ref: "#/components/responses/Unauthorized"
         "403":
           $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
         "422":
           $ref: "#/components/responses/ValidationFailed"
         "500":
@@ -4903,6 +4920,8 @@ components:
         field_ids:
           type: array
           minItems: 1
+          maxItems: 50
+          description: Talhões da fazenda que o agente considera; repetidos contam uma vez.
           items:
             type: string
         product_kind:
@@ -4915,6 +4934,7 @@ components:
       properties:
         conversation_id:
           type: [string, "null"]
+          format: uuid
           description: Nulo na primeira mensagem; depois, o valor devolvido na resposta.
         text:
           type: string

@@ -57,6 +57,8 @@ type dependencies struct {
 	Conditions     conditionsStorage
 	Weather        usecase.WeatherProvider
 	Trafficability usecase.TrafficabilitySettings
+	// PlannerAgent is the spray-planner agent (or the disabled one without a token).
+	PlannerAgent usecase.PlannerAgent
 	// PerimeterParser reads uploaded perimeter files.
 	PerimeterParser usecase.PerimeterParser
 	// Documents keeps the files of owner documents (S3, or disabled without a bucket).
@@ -196,5 +198,11 @@ func newRouteGroups(d dependencies) []httpadapter.RouteGroup {
 		GetTrafficability: usecase.NewGetFieldTrafficability(d.trafficabilityDeps()),
 	})
 
-	return []httpadapter.RouteGroup{users, invitations, companies, me, farms, owners, documents, terrain, trafficability}
+	planner := httpadapter.NewPlannerHandler(d.Logger, usecase.NewSendPlannerMessage(usecase.SendPlannerMessageDeps{
+		Farms: d.Registry, Fields: d.Registry, Measurer: d.Registry,
+		Trafficability: usecase.NewTrafficabilityEvaluator(d.trafficabilityDeps()),
+		Agent:          d.PlannerAgent, Clock: d.Clock, IDs: d.IDs, Log: d.Logger,
+	}))
+
+	return []httpadapter.RouteGroup{users, invitations, companies, me, farms, owners, documents, terrain, trafficability, planner}
 }

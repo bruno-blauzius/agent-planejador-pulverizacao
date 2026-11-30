@@ -66,6 +66,7 @@ func TestAdministrationOperationsDeclareTheirPermission(t *testing.T) {
 		"removeFieldTerrainAdjustment": "registry.write", "createRainGauge": "registry.write",
 		"updateRainGauge": "registry.write", "updateSoilProfile": "registry.write",
 		"recordRainReading": "field_conditions.record", "recordSoilInspection": "field_conditions.record",
+		"sendPlannerMessage": "planner.use",
 	}
 	for operation, permission := range want {
 		t.Run(operation, func(t *testing.T) {
@@ -99,9 +100,10 @@ func TestImplementedOperationsAreMarked(t *testing.T) {
 		"getFarmTerrain", "calculateFarmTerrain", "getFieldTerrain", "adjustFieldTerrain", "removeFieldTerrainAdjustment",
 		"listRainGauges", "createRainGauge", "updateRainGauge", "listRainReadings", "recordRainReading",
 		"recordSoilInspection", "getSoilProfile", "updateSoilProfile", "getFieldTrafficability",
+		"sendPlannerMessage",
 	}
 	stillPlanned := []string{
-		"login", "changeMyPassword", "getDashboard", "sendPlannerMessage", "listApplications",
+		"login", "changeMyPassword", "getDashboard", "getPlannerWindowMap", "getPlannerConditions", "listApplications",
 	}
 
 	statusOf := func(operation string) string {

@@ -406,8 +406,15 @@ func (p *PerimeterTools) MeasurePerimeter(context.Context, domain.Perimeter) (us
 
 // MeasurePerimeter implements usecase.PerimeterMeasurer with a fixed answer
 // (the geometry engine is the database's).
-func (r *Registry) MeasurePerimeter(context.Context, domain.Perimeter) (usecase.PerimeterMeasure, error) {
-	return usecase.PerimeterMeasure{Valid: true, AreaHa: 100}, nil
+// The interior point is the first vertex of the outer ring: on the border,
+// but enough to tell which shape was measured.
+func (r *Registry) MeasurePerimeter(_ context.Context, perimeter domain.Perimeter) (usecase.PerimeterMeasure, error) {
+	measure := usecase.PerimeterMeasure{Valid: true, AreaHa: 100}
+	if len(perimeter) > 0 && len(perimeter[0]) > 0 && len(perimeter[0][0]) > 0 {
+		first := perimeter[0][0][0]
+		measure.InteriorPoint = domain.GeoPoint{Lat: first[1], Lng: first[0]}
+	}
+	return measure, nil
 }
 
 // ---- helpers --------------------------------------------------------------------------

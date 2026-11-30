@@ -12,6 +12,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/bruno-blauzius/agent-planejador-pulverizacao/services/api/internal/adapter/agentclient"
 	httpadapter "github.com/bruno-blauzius/agent-planejador-pulverizacao/services/api/internal/adapter/http"
 	"github.com/bruno-blauzius/agent-planejador-pulverizacao/services/api/internal/adapter/perimeter"
 	"github.com/bruno-blauzius/agent-planejador-pulverizacao/services/api/internal/domain"
@@ -85,7 +86,7 @@ func composed(t *testing.T) (http.Handler, *fakes.Memory) {
 	groups := newRouteGroups(dependencies{
 		Logger: logger, Store: db, Registry: registry, PerimeterParser: perimeter.NewParser(),
 		Terrain: fakes.NewTerrain(registry), TerrainRules: domain.DefaultTerrainRules(), TerrainWakeup: noWakeup{},
-		Conditions: fakes.NewFieldConditions(registry), Weather: &fakes.Weather{},
+		Conditions: fakes.NewFieldConditions(registry), Weather: &fakes.Weather{}, PlannerAgent: agentclient.Disabled{},
 		Trafficability: usecase.TrafficabilitySettings{Location: time.UTC, GaugeMaxStaleness: 36 * time.Hour, InspectionValidity: 12 * time.Hour},
 		Documents:      fakes.NewObjectStore(),
 		Identity:       idp, Clock: clock, IDs: platform.UUIDGenerator{},
@@ -197,6 +198,7 @@ func TestLoadAppConfig(t *testing.T) {
 		"KEYCLOAK_AGENTES_AGRO_CLIENT_SECRET": secretInError,
 		"API_SESSION_ENC_KEY":                 key,
 		"API_INVITATION_TTL":                  "48h",
+		"API_PLANNER_AGENT_TOKEN":             secretInError,
 	}
 	lookup := func(values map[string]string) platform.LookupFunc {
 		return func(name string) (string, bool) {

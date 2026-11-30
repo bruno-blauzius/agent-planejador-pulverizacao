@@ -21,6 +21,9 @@ const (
 	codeInternal             = "internal_error"
 	codeProviderUnavailable  = "identity_provider_unavailable"
 	codeStorageUnavailable   = "document_storage_unavailable"
+	codeOutOfScope           = "out_of_scope"
+	codeAgentUnavailable     = "agent_unavailable"
+	codeWeatherUnavailable   = "weather_unavailable"
 )
 
 // apiError is a failure already expressed in HTTP terms. Handlers return it
@@ -107,6 +110,7 @@ var failureRules = []failureRule{
 	{domain.ErrNoAccessToProduct, http.StatusForbidden, "no_access_to_product", "sua conta não tem acesso ao Agentes Agro"},
 	{domain.ErrAmbiguousRole, http.StatusForbidden, "ambiguous_role", "sua conta tem mais de um papel no Agentes Agro"},
 	{usecase.ErrAccessDenied, http.StatusForbidden, codeForbidden, "usuário ou empresa inativos"},
+	{usecase.ErrOutOfScope, http.StatusForbidden, codeOutOfScope, "fazenda fora do seu escopo"},
 	{usecase.ErrForbidden, http.StatusForbidden, codeForbidden, "você não tem permissão para esta ação"},
 
 	{usecase.ErrEmailAlreadyRegistered, http.StatusConflict, "email_already_registered", "e-mail já cadastrado"},
@@ -126,5 +130,7 @@ var failureRules = []failureRule{
 	{usecase.ErrUnsupportedDocumentMedia, http.StatusUnsupportedMediaType, codeUnsupportedMediaType, "formato não suportado: envie PDF, JPEG ou PNG"},
 
 	{usecase.ErrIdentityProviderUnavailable, http.StatusBadGateway, codeProviderUnavailable, "o provedor de identidade está indisponível"},
+	{usecase.ErrWeatherUnavailable, http.StatusBadGateway, codeWeatherUnavailable, "a previsão do tempo está indisponível"},
+	{usecase.ErrAgentUnavailable, http.StatusBadGateway, codeAgentUnavailable, "o agente de pulverização está indisponível"},
 	{usecase.ErrDocumentStorageUnavailable, http.StatusServiceUnavailable, codeStorageUnavailable, "o armazenamento de documentos está indisponível; tente mais tarde"},
 }

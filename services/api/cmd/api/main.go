@@ -109,11 +109,15 @@ func run() error {
 	if err != nil {
 		return err
 	}
+	plannerAgent, err := newPlannerAgent(cfg.PlannerAgent, logger)
+	if err != nil {
+		return err
+	}
 	wired := dependencies{
 		Logger: logger, Store: database, Registry: database, PerimeterParser: perimeter.NewParser(),
 		Documents: documents, Identity: identity, Clock: clock, IDs: ids, Settings: settings,
 		Terrain: database, TerrainRules: cfg.Terrain.Rules, TerrainWakeup: terrain.Wakeup,
-		Conditions: database, Weather: weather, Trafficability: trafficability,
+		Conditions: database, Weather: weather, Trafficability: trafficability, PlannerAgent: plannerAgent,
 	}
 	groups := newRouteGroups(wired)
 	// The daily soil history runs the same trafficability core as the GET route.

@@ -29,6 +29,9 @@ type appConfig struct {
 	Terrain platform.TerrainConfig
 	// Trafficability is the rain and soil configuration (ADR 0022): weather source and validity windows.
 	Trafficability platform.TrafficabilityConfig
+	// PlannerAgent locates the spray-planner agent (ADR 0026); without a token
+	// POST /planner/messages answers 502 agent_unavailable.
+	PlannerAgent platform.PlannerAgentConfig
 }
 
 // loadAppConfig reads and validates everything the API needs to start. Errors
@@ -65,9 +68,14 @@ func loadAppConfig(lookup platform.LookupFunc) (appConfig, error) {
 	if err != nil {
 		return appConfig{}, fmt.Errorf("trafficability: %w", err)
 	}
+	plannerAgent, err := platform.LoadPlannerAgentConfig(lookup)
+	if err != nil {
+		return appConfig{}, fmt.Errorf("planner agent: %w", err)
+	}
 	return appConfig{
 		Config: base, Database: database, Keycloak: identity, OIDC: session,
 		Documents: documents, DocumentsEnabled: documentsEnabled, Terrain: terrain, Trafficability: trafficability,
+		PlannerAgent: plannerAgent,
 	}, nil
 }
 
@@ -120,6 +128,11 @@ func (c appConfig) logValue() slog.Value {
 			slog.Bool("history_enabled", c.Trafficability.History.Enabled),
 			slog.Int("history_hour", c.Trafficability.History.Hour),
 			slog.Int("history_concurrency", c.Trafficability.History.Concurrency),
+		),
+		slog.Group("planner_agent",
+			slog.String("url", c.PlannerAgent.BaseURL),
+			slog.Bool("enabled", c.PlannerAgent.Enabled()),
+			slog.Duration("timeout", c.PlannerAgent.Timeout),
 		),
 	)
 }
