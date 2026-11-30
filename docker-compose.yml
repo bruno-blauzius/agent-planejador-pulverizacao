@@ -158,6 +158,11 @@ services:
       AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
       AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
       AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+      # Agente do Planejador (ADR 0026): rota interna do spray-planner, pela rede agro (não pelo Kong).
+      # PLANNER_AGENT_TOKEN é o segredo compartilhado com o spray-planner; vazio = chat responde 502.
+      API_PLANNER_AGENT_URL: ${API_PLANNER_AGENT_URL:-http://spray-planner:8000}
+      API_PLANNER_AGENT_TOKEN: ${PLANNER_AGENT_TOKEN:-}
+      API_PLANNER_AGENT_TIMEOUT: ${API_PLANNER_AGENT_TIMEOUT:-60s}
     ports:
       - "127.0.0.1:${API_HOST_PORT:-8080}:8080"
     depends_on:
@@ -177,8 +182,10 @@ services:
     image: agentes-agro/spray-planner:dev
     environment:
       SPRAY_PLANNER_LOG_LEVEL: ${SPRAY_PLANNER_LOG_LEVEL:-INFO}
-      # O agente lê talhões pela API, nunca pelo banco.
+      # O agente lê talhões pela API, nunca pelo banco: hoje eles chegam no corpo de cada mensagem (ADR 0026).
       SPRAY_PLANNER_API_BASE_URL: http://agro-api:8080
+      # Segredo da rota interna da conversa, o mesmo da API; vazio = a rota não é montada.
+      SPRAY_PLANNER_INTERNAL_TOKEN: ${PLANNER_AGENT_TOKEN:-}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       SPRAY_PLANNER_LLM_MODEL: ${SPRAY_PLANNER_LLM_MODEL:-openai:gpt-4.1-mini}
       LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
