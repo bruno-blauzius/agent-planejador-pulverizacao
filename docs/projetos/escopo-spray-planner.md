@@ -28,6 +28,7 @@
 | `find_field_spray_windows`: janelas de vários talhões | `FindFieldSprayWindows` | 3 |
 | `list_fields`: talhões por fazenda, cultura ou nome | `ListFields` | 3 |
 | `get_last_application`: última aplicação do talhão | `GetLastApplication` | 3 |
+| `recommend_application_method`: indicação do método de aplicação | `RecommendApplicationMethod` | ADR 0025 |
 | Proposta de aplicação (com interrupt) | `ProposeApplication` | 4 |
 
 Regras no `domain`, casos de uso na `application`, ferramentas finas em `adapters/inbound/agent/` (ADR 0023), que recebem os casos de uso prontos em `AgentUseCases`. Na fase 3, talhões e histórico vêm de um catálogo em memória (`adapters/outbound/fields/`); o cliente HTTP da API entra quando a API orquestrar o agente, depois do ADR de autenticação entre o agente e a API. Formato da saída e valores iniciais no ADR 0024.

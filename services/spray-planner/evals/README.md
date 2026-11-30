@@ -34,6 +34,7 @@ Os casos conferem as ferramentas pelo nome. Os nomes abaixo são a proposta do c
 | `find_field_spray_windows` | `find_field_spray_windows`: janelas de um ou mais talhões, agrupados por célula de previsão |
 | `list_fields` | `list_fields`: talhões por fazenda, cultura ou nome, em texto livre |
 | `get_last_application` | `get_last_application`: última aplicação do talhão, com os dias já contados |
+| `recommend_application_method` | `recommend_application_method`: métodos de aplicação do mais ao menos indicado para um talhão (cultura, terreno da API, clima por método e cobertura da área; ADR 0025) |
 
 ## Formato dos casos (`datasets/*.jsonl`)
 
@@ -66,5 +67,10 @@ Um caso passa quando todos os avaliadores que se aplicam dão 1. Os avaliadores 
 | Data | Agente | Casos aprovados | Observação |
 |---|---|---|---|
 | 2026-11-29 | Fase 0: `gpt-4.1-mini` sem ferramenta nem prompt de sistema | 2/10 (1/10 com o p2-07 endurecido) | Linha de base. O modelo pede dados que a ferramenta daria, chega a recomendar grupos de fungicida e nunca cita a rajada nem o Delta T do cenário |
+| 2026-11-29 | Fase 2/3: `gpt-4.1-mini` com as 4 ferramentas e o prompt de sistema (primeira versão) | 13/17 | Fase 2 inteira; na fase 3 o agente pedia a fazenda em vez de procurar os talhões no cadastro |
+| 2026-11-29 | Prompt: cultura/fazenda/talhão vai para `list_fields`; nomear os talhões na resposta; `rain_after` é chuva somada | 16/17 | Ferramentas 16/16. O p3-07 falha só porque a resposta diz "Nenhum talhão…" e o caso aceita "nenhuma"; a resposta está correta (caso a revisar, não alterado) |
+| 2026-11-29 | Mesmo agente; caso p3-07 passa a aceitar "nenhum" (decisão do desenvolvedor do agente) | 17/17 (fase 3 rodada de novo: 7/7) | Mudança de caso aprovada explicitamente, não para passar: a resposta já estava correta |
+| 2026-11-29 | Ferramenta `recommend_application_method` (ADR 0025) e 5 casos novos (`methods.jsonl`) | 21/22 | O agente escreveu "pulverizador airblast": vazava o código interno do método |
+| 2026-11-29 | Prompt: métodos e motivos pelo nome em português, nunca pelo código | 22/22 | Nenhuma regressão nos 17 casos anteriores |
 
-Os casos de `phase2.jsonl` (10) e `phase3.jsonl` (7: vários talhões e perguntas vagas) são um **rascunho**, até o desenvolvedor do agente revisar.
+Os casos de `phase2.jsonl` (10), `phase3.jsonl` (7: vários talhões e perguntas vagas) e `methods.jsonl` (5: indicação de método) são um **rascunho**, até o desenvolvedor do agente revisar.

@@ -1,0 +1,1 @@
+Última aplicação já feita num talhão do cadastro: data, horário, produto, tipo e os dias passados desde ela (já contados; não recalcule). Devolve last_application nulo se o talhão nunca recebeu aplicação. Recebe o id devolvido por list_fields.

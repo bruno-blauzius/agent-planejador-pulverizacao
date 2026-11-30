@@ -1,6 +1,6 @@
 # ADR 0023: Agente do planejador com LangChain 1.x, LangGraph e LangSmith
 
-- **Status:** proposto (2026-11-29); fase 0 implementada (modelo OpenAI respondendo pela CLI)
+- **Status:** proposto (2026-11-29); fases 0, 2 e 3 implementadas (agente com `create_agent`, 4 ferramentas, prompt versionado e conversa com memória na CLI; 16/17 nas avaliações)
 - **Data:** 2026-11-29
 
 ## Contexto
